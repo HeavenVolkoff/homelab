@@ -14,7 +14,7 @@ configs:
 
 services:
   maria_db:
-    image: docker.io/library/mariadb:lts@sha256:8164f184d16c30e2f159e30518113667b796306dff0fe558876ab1ff521a682f
+    image: docker.io/library/mariadb:lts@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
     deploy:
       resources:
         limits:
