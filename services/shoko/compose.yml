@@ -1,6 +1,6 @@
 services:
   shoko:
-    image: docker.io/shokoanime/server:daily@sha256:98afa9783df3f7d1cc25253a692bd9bb227a2bb2307db41808ccb929342c83bc
+    image: docker.io/shokoanime/server:daily@sha256:c86aa48d5ba2cc897870f76794023256d8b33c498f5dcd0b4f5b2046b5a9a98d
     deploy:
       resources:
         limits:
